@@ -1,0 +1,5 @@
+*.bak
+*.qsf
+*.qpf
+*.vcd
+obj_dir
